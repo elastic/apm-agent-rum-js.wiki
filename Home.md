@@ -17,7 +17,7 @@ Here is an example of activating the agent in 10% of the clients:
 var active = Math.random() < 0.1
 import { init as initApm } from 'elastic-apm-js-base'
 var apm = initApm({
-  active:active,
+  active: active,
   serviceName: '',
   serverUrl: ''
 })
