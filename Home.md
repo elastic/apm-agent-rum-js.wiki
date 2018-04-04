@@ -9,7 +9,9 @@ Use `window.elasticApm.setInitialPageLoadName('page name')` to set the current p
 Currently we gather initial page load performance timings (latest version is called navigation timing by W3C) which includes different events in a page life cycle, events from navigation start, fetching the document, parsing the document to executing scripts and up until the load event is fired. [MDN docs](https://developer.mozilla.org/en-US/docs/Web/API/PerformanceTiming)
 
 # How to sample clients?
-Currently we suggest to activate the agent base on the sampling algorithm, here is an example of sampling 10% of the clients:
+Currently we suggest to activate the agent based on the sampling algorithm.
+
+Here is an example of activating the agent in 10% of the clients:
 
 ```
 var active = Math.random() < 0.1
