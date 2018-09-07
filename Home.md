@@ -25,3 +25,10 @@ var apm = initApm({
   serverUrl: ''
 })
 ```
+
+
+# if there are different pieces of a page loading independently on a screen, does the RUM experience identify domComplete when all services  are rendered or when frame of page is rendered
+
+
+`domComplete` is capture using [PerformanceTiming API](https://developer.mozilla.org/en-US/docs/Web/API/PerformanceTiming/domComplete) and basically it shows the time that all synchronous resources are loaded that were present in the initial html doc and all sync JS execution are finished and just before the load event is about to be fired.
+In this case it depends on what exactly do you mean by “independently”, for example are the being loaded using a SPA framework that loads components separately, then the answer is that `domComplete` does not capture those separate components since a SPA framework usually controls page after the load event is fired.
