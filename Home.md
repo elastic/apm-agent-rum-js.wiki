@@ -30,4 +30,4 @@ var apm = initApm({
 # `domComplete`
 
 `domComplete` is capture using [PerformanceTiming API](https://developer.mozilla.org/en-US/docs/Web/API/PerformanceTiming/domComplete) and basically it shows the time that all synchronous resources are loaded that were present in the initial html doc and all sync JS execution are finished and just before the load event is about to be fired.
-For example a SPA framework that loads components separately, then the answer is that `domComplete` does not capture those separate components since a SPA framework usually controls page after the load event is fired.
+For example a SPA framework (such as Angular) that loads components separately and asynchronously, then the answer is that `domComplete` does not capture those separate components since a SPA framework usually controls page after the load event is fired.
